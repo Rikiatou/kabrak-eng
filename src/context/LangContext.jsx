@@ -410,7 +410,11 @@ export const translations = {
 };
 
 export function LangProvider({ children }) {
-  const [lang, setLang] = useState('fr');
+  const [lang, setLang] = useState(() => {
+    if (typeof window === 'undefined') return 'fr';
+    const param = new URLSearchParams(window.location.search).get('lang');
+    return param === 'en' ? 'en' : 'fr';
+  });
   const t = translations[lang];
   return (
     <LangContext.Provider value={{ lang, setLang, t }}>
