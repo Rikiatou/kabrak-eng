@@ -1,0 +1,45 @@
+# KABRAK ENG
+
+> KABRAK ENG is a software company based in Douala, Cameroon. It builds websites, custom software, mobile apps and business management software for businesses across Africa (French- and English-speaking countries), and runs 5 SaaS products in production. Works in English and French.
+
+- Website: https://kabrakeng.com
+- Contact: WhatsApp +237 653 56 18 62, contact@kabrakeng.com
+- Services: Website design and development; Custom software development; Mobile app development; Business management software; Automation and AI
+- How we work: 30-minute call, fixed-price quote within 48 hours, development with regular reviews, going live with training and follow-up.
+- Countries: Cameroon, Côte d'Ivoire, Senegal, Gabon, Congo, Benin, Togo, Burkina Faso, Mali, Chad, Guinea, DR Congo, Morocco, Nigeria, Ghana, Kenya, Rwanda, Uganda, Tanzania, South Africa
+
+## Products
+- [KABRAK Store](https://kabrak-store.kabrakeng.com/): POS and stock management for shops and businesses
+- [KABRAK Optic Pro](https://kabrakopticpro.com/): management software for opticians
+- [KABRAK Beauty & Spa](https://beautyspa.kabrakeng.com/): management for beauty salons and spas
+- [KABRAK Retail ERP](https://kabrak-supermarket-erp-frontend.vercel.app/): ERP for supermarkets
+- [KABRAK Exchange](https://exchange.kabrakeng.com/): management for currency exchange offices
+
+## Pages
+- [Services (English)](https://kabrakeng.com/en/services/) · [Services (français)](https://kabrakeng.com/nos-services/)
+- [Website design and development](https://kabrakeng.com/en/services/website-design/) · [Création de site web](https://kabrakeng.com/service/creation-site-web/)
+- [Custom software development](https://kabrakeng.com/en/services/software-development/) · [Développement de logiciel sur mesure](https://kabrakeng.com/service/developpement-logiciel/)
+- [Mobile app development](https://kabrakeng.com/en/services/mobile-app-development/) · [Développement d'application mobile](https://kabrakeng.com/service/application-mobile/)
+- [Business management software](https://kabrakeng.com/en/services/business-management-software/) · [Logiciel de gestion pour entreprise](https://kabrakeng.com/service/logiciel-de-gestion/)
+- [Automation and AI](https://kabrakeng.com/en/services/automation-ai/) · [Automatisation et intelligence artificielle](https://kabrakeng.com/service/automatisation-ia/)
+- [Software and web agency in Cameroon](https://kabrakeng.com/en/agency/cameroon/) · [Agence au Cameroun](https://kabrakeng.com/agence/cameroun/)
+- [Software and web agency in Côte d'Ivoire](https://kabrakeng.com/en/agency/cote-d-ivoire/) · [Agence en Côte d'Ivoire](https://kabrakeng.com/agence/cote-d-ivoire/)
+- [Software and web agency in Senegal](https://kabrakeng.com/en/agency/senegal/) · [Agence au Sénégal](https://kabrakeng.com/agence/senegal/)
+- [Software and web agency in Gabon](https://kabrakeng.com/en/agency/gabon/) · [Agence au Gabon](https://kabrakeng.com/agence/gabon/)
+- [Software and web agency in Congo](https://kabrakeng.com/en/agency/congo/) · [Agence au Congo](https://kabrakeng.com/agence/congo/)
+- [Software and web agency in Benin](https://kabrakeng.com/en/agency/benin/) · [Agence au Bénin](https://kabrakeng.com/agence/benin/)
+- [Software and web agency in Togo](https://kabrakeng.com/en/agency/togo/) · [Agence au Togo](https://kabrakeng.com/agence/togo/)
+- [Software and web agency in Burkina Faso](https://kabrakeng.com/en/agency/burkina-faso/) · [Agence au Burkina Faso](https://kabrakeng.com/agence/burkina-faso/)
+- [Software and web agency in Mali](https://kabrakeng.com/en/agency/mali/) · [Agence au Mali](https://kabrakeng.com/agence/mali/)
+- [Software and web agency in Chad](https://kabrakeng.com/en/agency/chad/) · [Agence au Tchad](https://kabrakeng.com/agence/tchad/)
+- [Software and web agency in Guinea](https://kabrakeng.com/en/agency/guinea/) · [Agence en Guinée](https://kabrakeng.com/agence/guinee/)
+- [Software and web agency in DR Congo](https://kabrakeng.com/en/agency/dr-congo/) · [Agence en RD Congo](https://kabrakeng.com/agence/rdc/)
+- [Software and web agency in Morocco](https://kabrakeng.com/en/agency/morocco/) · [Agence au Maroc](https://kabrakeng.com/agence/maroc/)
+- [Software and web agency in Nigeria](https://kabrakeng.com/en/agency/nigeria/) · [Agence au Nigeria](https://kabrakeng.com/agence/nigeria/)
+- [Software and web agency in Ghana](https://kabrakeng.com/en/agency/ghana/) · [Agence au Ghana](https://kabrakeng.com/agence/ghana/)
+- [Software and web agency in Kenya](https://kabrakeng.com/en/agency/kenya/) · [Agence au Kenya](https://kabrakeng.com/agence/kenya/)
+- [Software and web agency in Rwanda](https://kabrakeng.com/en/agency/rwanda/) · [Agence au Rwanda](https://kabrakeng.com/agence/rwanda/)
+- [Software and web agency in Uganda](https://kabrakeng.com/en/agency/uganda/) · [Agence en Ouganda](https://kabrakeng.com/agence/ouganda/)
+- [Software and web agency in Tanzania](https://kabrakeng.com/en/agency/tanzania/) · [Agence en Tanzanie](https://kabrakeng.com/agence/tanzanie/)
+- [Software and web agency in South Africa](https://kabrakeng.com/en/agency/south-africa/) · [Agence en Afrique du Sud](https://kabrakeng.com/agence/afrique-du-sud/)
+- [FAQ](https://kabrakeng.com/faq/) · [FAQ in English](https://kabrakeng.com/en/faq/)
